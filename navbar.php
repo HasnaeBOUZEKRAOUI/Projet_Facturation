@@ -42,6 +42,9 @@
 <a href="/Facturation/Statistique/delai.php" class="nav-link link-dark">
     ▸ Délai
 </a>
+<a href="/Facturation/Statistique/PDFFactureArabe.php" class="nav-link link-dark">
+    ▸ Télécharger Facture
+</a>
 
   </ul>
 </li>
